@@ -1,0 +1,16 @@
+{
+  "name": "web-directory-picker",
+  "version": "1.0.0",
+  "description": "把 DeepSeek Harness Web 界面「添加工作区」的目录选择固定为官方应用内浏览对话框（禁用 directory-picker-auto 在本机的 native 解析，组合官方 browse 组合对）。",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/daemtri/web-directory-picker.git"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}

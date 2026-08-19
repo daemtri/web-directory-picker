@@ -1,0 +1,18 @@
+# web-directory-picker bundle patch.
+#
+# 固定目录选择交互为官方应用内浏览（Web 对话框）。
+#
+# 出厂的 directory-picker-auto 在启动时探测宿主处境；本机有显示会话时解析为
+# native（node 启动的 OS 原生目录框）。按目录选择 seam 文档的固定方式：
+# 禁用 auto 行，直接组合官方 browse 组合对——宿主后端提供 list/createDirectory
+# 浏览原语，浏览器表面在两个 directory-flow 洞注册官方「选择工作区目录」对话框。
+
+- id: directory-picker
+  disabled: true
+
+- insert:
+    - id: directory-picker-browse
+      name: '@deepseek-ai/dsh-host-directory-picker-browse'
+
+    - id: ui-directory-picker-browse
+      name: '@deepseek-ai/dsh-client-ui-directory-picker-browse'
