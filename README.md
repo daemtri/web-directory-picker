@@ -1,3 +1,5 @@
+**中文** | [English](README.en.md)
+
 # web-directory-picker
 
 DeepSeek Harness **组合插件（bundle）**：把 Web 界面「添加工作区」的目录选择固定为
